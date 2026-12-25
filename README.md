@@ -2,7 +2,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081C24,50:123C3A,100:00A88F&amp;height=220&amp;section=header&amp;text=StephenTang0736&amp;fontSize=52&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=AI%20Applications%20%C2%B7%20Automation%20%C2%B7%20Data%20Tools&amp;descAlignY=61&amp;descSize=19" width="100%" alt="StephenTang0736 profile banner" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=00A88F&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=45&amp;lines=Build+AI-native+applications;Automate+repetitive+work;Turn+ideas+into+reliable+tools;Ship+with+Python%2C+JavaScript+and+Docker" alt="Build AI-native applications; Automate repetitive work; Turn ideas into reliable tools" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=00C9A7&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=45&amp;lines=Build+AI-native+applications;Automate+repetitive+work;Turn+ideas+into+reliable+tools;Ship+with+Python%2C+JavaScript+and+Docker" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=008F76&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=45&amp;lines=Build+AI-native+applications;Automate+repetitive+work;Turn+ideas+into+reliable+tools;Ship+with+Python%2C+JavaScript+and+Docker" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=008F76&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=45&amp;lines=Build+AI-native+applications;Automate+repetitive+work;Turn+ideas+into+reliable+tools;Ship+with+Python%2C+JavaScript+and+Docker" alt="Build AI-native applications; Automate repetitive work; Turn ideas into reliable tools" />
+    </picture>
   </a>
 
   <p>
@@ -83,9 +87,9 @@
   <br /><br />
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=00C9A7&amp;text_color=C9D1D9&amp;icon_color=00C9A7&amp;rank_icon=github" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github" />
-    <img width="410" src="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github" alt="GitHub development statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=00C9A7&amp;text_color=C9D1D9&amp;icon_color=00C9A7&amp;rank_icon=github&amp;cache_seconds=21600" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github&amp;cache_seconds=21600" />
+    <img width="410" src="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github&amp;cache_seconds=21600" alt="GitHub development statistics" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=00C9A7&amp;fire=FF6B35&amp;currStreakLabel=00C9A7&amp;sideLabels=00C9A7&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;dates=8B949E" />
