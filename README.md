@@ -94,12 +94,6 @@ principle: Make it useful.</code></pre>
       <td align="center"><img src="https://img.shields.io/badge/status-deployed-147D92?style=flat-square" alt="gov-crawler deployed" /></td>
     </tr>
     <tr>
-      <td><code>samrela-learning-automation</code></td>
-      <td>支持 OCR 登录、课程配额、断点续播与证明下载的网络学院自动化工具</td>
-      <td>JavaScript · Playwright · OCR · Docker</td>
-      <td align="center"><img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="learning automation working" /></td>
-    </tr>
-    <tr>
       <td><code>sync_tool</code></td>
       <td>面向项目环境与通用内容的压缩、加密、校验、分卷备份和恢复工具</td>
       <td>Python · AES-256-GCM · ECC · SHA-256</td>
