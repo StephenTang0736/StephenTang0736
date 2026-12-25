@@ -50,40 +50,48 @@
 
 <sub>以下项目当前为私有仓库，这里展示其用途、核心技术与开发阶段。</sub>
 
-<table width="100%"><tr><td>
-  <p><strong><code>chat-relay</code> · 个人 AI 对话助手</strong> <img src="https://img.shields.io/badge/v1.6.0-active-00A88F?style=flat-square" alt="chat-relay v1.6.0 active" /></p>
-  <p>账号隔离、长期记忆、联网工具、多模态输入、语音与音乐能力集于一个可部署的个人对话系统。</p>
-  <p><code>Python</code> <code>FastAPI</code> <code>Nuxt</code> <code>Vue</code> <code>SQLite</code></p>
-</td></tr></table>
-
-<table width="100%"><tr><td>
-  <p><strong><code>AINovelGenerator</code> · 长篇小说生成系统</strong> <img src="https://img.shields.io/badge/status-active-00A88F?style=flat-square" alt="AI Novel Generator active" /></p>
-  <p>从初始设定生成世界观、角色与章节正文，通过 RAG、角色状态跟踪和断点续写保持长篇创作连续性。</p>
-  <p><code>Python</code> <code>OpenAI API</code> <code>ChromaDB</code> <code>SDXL</code></p>
-</td></tr></table>
-
-<table width="100%"><tr><td>
-  <p><strong><code>gov-crawler</code> · 公开信息采集与报表</strong> <img src="https://img.shields.io/badge/status-deployed-147D92?style=flat-square" alt="gov-crawler deployed" /></p>
-  <p>自动完成政府公开信息采集、变更检测、人工审核、消息通知与 Excel 台账生成。</p>
-  <p><code>Python</code> <code>Playwright</code> <code>SQLite</code> <code>Docker</code></p>
-</td></tr></table>
-
-<details>
-  <summary><strong>更多项目</strong> · sync_tool / claude_relay_probe</summary>
-  <br />
-
-  <table width="100%"><tr><td>
-    <p><strong><code>sync_tool</code> · 加密同步与备份</strong> <img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="sync tool working" /></p>
-    <p>面向项目环境与通用内容，提供压缩、加密、校验、分卷备份和恢复能力。</p>
-    <p><code>Python</code> <code>AES-256-GCM</code> <code>ECC</code> <code>SHA-256</code></p>
-  </td></tr></table>
-
-  <table width="100%"><tr><td>
-    <p><strong><code>claude_relay_probe</code> · API 中转站检测</strong> <img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="Claude relay probe working" /></p>
-    <p>检测 Claude API 中转站的响应格式、SSE 协议、基础能力与上下文召回。</p>
-    <p><code>Python</code> <code>Claude API</code> <code>SSE</code></p>
-  </td></tr></table>
-</details>
+<table>
+  <thead>
+    <tr>
+      <th align="left">项目</th>
+      <th align="left">项目简介</th>
+      <th align="left">核心技术</th>
+      <th align="center">阶段</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>chat-relay</code></td>
+      <td>带账号隔离、长期记忆、联网工具、多模态输入、语音与音乐能力的个人 AI 对话助手</td>
+      <td>Python · FastAPI · Nuxt · Vue · SQLite</td>
+      <td align="center"><img src="https://img.shields.io/badge/v1.6.0-active-00A88F?style=flat-square" alt="chat-relay v1.6.0 active" /></td>
+    </tr>
+    <tr>
+      <td><code>AINovelGenerator</code></td>
+      <td>从初始设定到世界观、角色和章节正文的长篇小说生成系统，支持 RAG 与断点续写</td>
+      <td>Python · OpenAI API · ChromaDB · SDXL</td>
+      <td align="center"><img src="https://img.shields.io/badge/status-active-00A88F?style=flat-square" alt="AI Novel Generator active" /></td>
+    </tr>
+    <tr>
+      <td><code>gov-crawler</code></td>
+      <td>政府公开信息采集、变更检测、人工审核、消息通知与 Excel 台账生成</td>
+      <td>Python · Playwright · SQLite · Docker</td>
+      <td align="center"><img src="https://img.shields.io/badge/status-deployed-147D92?style=flat-square" alt="gov-crawler deployed" /></td>
+    </tr>
+    <tr>
+      <td><code>sync_tool</code></td>
+      <td>面向项目环境与通用内容的压缩、加密、校验、分卷备份和恢复工具</td>
+      <td>Python · AES-256-GCM · ECC · SHA-256</td>
+      <td align="center"><img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="sync tool working" /></td>
+    </tr>
+    <tr>
+      <td><code>claude_relay_probe</code></td>
+      <td>检测 Claude API 中转站的响应格式、SSE 协议、基础能力与上下文召回</td>
+      <td>Python · Claude API · SSE</td>
+      <td align="center"><img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="Claude relay probe working" /></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 开发进度
 
