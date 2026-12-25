@@ -23,31 +23,12 @@
 
 ## 关于我
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <p>我专注于将 AI 能力与真实业务流程结合，偏好完整、可部署、可维护的解决方案。</p>
-      <ul>
-        <li><strong>AI 应用：</strong>个人对话系统、长期记忆、RAG 与长篇内容生成</li>
-        <li><strong>自动化：</strong>Playwright 浏览器自动化、公开信息采集与通知报表</li>
-        <li><strong>工程实践：</strong>数据隔离、加密备份、断点恢复与 Docker 部署</li>
-        <li><strong>当前方向：</strong>让 AI 工具更可靠，让个人工作流更自主</li>
-      </ul>
-    </td>
-    <td width="42%" valign="top">
-      <pre lang="yaml"><code>focus:
-  - AI-native products
-  - Automation systems
-  - Data ownership
-stack:
-  backend: Python / FastAPI
-  frontend: Vue / Nuxt
-  data: SQLite / ChromaDB
-  delivery: Docker / Linux
-principle: Make it useful.</code></pre>
-    </td>
-  </tr>
-</table>
+我专注于将 AI 能力与真实业务流程结合，构建完整、可部署、可维护的解决方案。
+
+- **AI 应用：** 个人对话系统、长期记忆、RAG 与长篇内容生成
+- **自动化：** Playwright 浏览器自动化、公开信息采集与通知报表
+- **工程实践：** 数据隔离、加密备份、断点恢复与 Docker 部署
+- **当前方向：** 让 AI 工具更可靠，让个人工作流更自主
 
 ## 技术工具箱
 
@@ -65,48 +46,35 @@ principle: Make it useful.</code></pre>
 
 <sub>以下项目当前为私有仓库，这里展示其用途、核心技术与开发阶段。</sub>
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">项目</th>
-      <th align="left">项目简介</th>
-      <th align="left">核心技术</th>
-      <th align="center">阶段</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>chat-relay</code></td>
-      <td>带账号隔离、长期记忆、联网工具、多模态输入、语音与音乐能力的个人 AI 对话助手</td>
-      <td>Python · FastAPI · Nuxt · Vue · SQLite</td>
-      <td align="center"><img src="https://img.shields.io/badge/v1.6.0-active-00A88F?style=flat-square" alt="chat-relay v1.6.0 active" /></td>
-    </tr>
-    <tr>
-      <td><code>AINovelGenerator</code></td>
-      <td>从初始设定到世界观、角色和章节正文的长篇小说生成系统，支持 RAG 与断点续写</td>
-      <td>Python · OpenAI API · ChromaDB · SDXL</td>
-      <td align="center"><img src="https://img.shields.io/badge/status-active-00A88F?style=flat-square" alt="AI Novel Generator active" /></td>
-    </tr>
-    <tr>
-      <td><code>gov-crawler</code></td>
-      <td>政府公开信息采集、变更检测、人工审核、消息通知与 Excel 台账生成</td>
-      <td>Python · Playwright · SQLite · Docker</td>
-      <td align="center"><img src="https://img.shields.io/badge/status-deployed-147D92?style=flat-square" alt="gov-crawler deployed" /></td>
-    </tr>
-    <tr>
-      <td><code>sync_tool</code></td>
-      <td>面向项目环境与通用内容的压缩、加密、校验、分卷备份和恢复工具</td>
-      <td>Python · AES-256-GCM · ECC · SHA-256</td>
-      <td align="center"><img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="sync tool working" /></td>
-    </tr>
-    <tr>
-      <td><code>claude_relay_probe</code></td>
-      <td>检测 Claude API 中转站的响应格式、SSE 协议、基础能力与上下文召回</td>
-      <td>Python · Claude API · SSE</td>
-      <td align="center"><img src="https://img.shields.io/badge/status-working-147D92?style=flat-square" alt="Claude relay probe working" /></td>
-    </tr>
-  </tbody>
-</table>
+<details open>
+  <summary><strong>chat-relay</strong> · 个人 AI 对话助手</summary>
+  <p>账号隔离、长期记忆、联网工具、多模态输入、语音与音乐能力集于一个可部署的个人对话系统。</p>
+  <p><sub><strong>v1.6.0 · Active</strong><br />Python · FastAPI · Nuxt · Vue · SQLite</sub></p>
+</details>
+
+<details open>
+  <summary><strong>AINovelGenerator</strong> · 长篇小说生成系统</summary>
+  <p>从初始设定生成世界观、角色与章节正文，通过 RAG、角色状态跟踪和断点续写保持长篇创作连续性。</p>
+  <p><sub><strong>Active</strong><br />Python · OpenAI API · ChromaDB · SDXL</sub></p>
+</details>
+
+<details open>
+  <summary><strong>gov-crawler</strong> · 公开信息采集与报表</summary>
+  <p>自动完成政府公开信息采集、变更检测、人工审核、消息通知与 Excel 台账生成。</p>
+  <p><sub><strong>Deployed</strong><br />Python · Playwright · SQLite · Docker</sub></p>
+</details>
+
+<details>
+  <summary><strong>sync_tool</strong> · 加密同步与备份</summary>
+  <p>面向项目环境与通用内容，提供压缩、加密、校验、分卷备份和恢复能力。</p>
+  <p><sub><strong>Working</strong><br />Python · AES-256-GCM · ECC · SHA-256</sub></p>
+</details>
+
+<details>
+  <summary><strong>claude_relay_probe</strong> · API 中转站检测</summary>
+  <p>检测 Claude API 中转站的响应格式、SSE 协议、基础能力与上下文召回。</p>
+  <p><sub><strong>Working</strong><br />Python · Claude API · SSE</sub></p>
+</details>
 
 ## 开发进度
 
@@ -117,50 +85,22 @@ principle: Make it useful.</code></pre>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=00C9A7&amp;text_color=C9D1D9&amp;icon_color=00C9A7&amp;rank_icon=github" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github" alt="GitHub development statistics" />
+    <img width="410" src="https://github-readme-stats.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github" alt="GitHub development statistics" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=00C9A7&amp;fire=FF6B35&amp;currStreakLabel=00C9A7&amp;sideLabels=00C9A7&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;dates=8B949E" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=008F76&amp;fire=FF6B35&amp;currStreakLabel=008F76&amp;sideLabels=008F76&amp;currStreakNum=24292F&amp;sideNums=24292F&amp;dates=57606A" />
-    <img width="49%" src="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=008F76&amp;fire=FF6B35&amp;currStreakLabel=008F76&amp;sideLabels=008F76&amp;currStreakNum=24292F&amp;sideNums=24292F&amp;dates=57606A" alt="GitHub contribution streak" />
-  </picture>
-
-  <br /><br />
-
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=StephenTang0736&amp;theme=transparent" alt="GitHub development activity and contribution summary" />
-
-  <br /><br />
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/00C9A7/StephenTang0736" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/008F76/StephenTang0736" />
-    <img width="96%" src="https://ghchart.rshah.org/008F76/StephenTang0736" alt="GitHub contribution calendar" />
+    <img width="410" src="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=008F76&amp;fire=FF6B35&amp;currStreakLabel=008F76&amp;sideLabels=008F76&amp;currStreakNum=24292F&amp;sideNums=24292F&amp;dates=57606A" alt="GitHub contribution streak" />
   </picture>
 </div>
 
 ## 工作方式
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <strong>01 · 发现问题</strong><br />
-        <sub>从真实需求与重复劳动出发</sub>
-      </td>
-      <td align="center" width="25%">
-        <strong>02 · 设计系统</strong><br />
-        <sub>拆分数据、流程与失败边界</sub>
-      </td>
-      <td align="center" width="25%">
-        <strong>03 · 构建验证</strong><br />
-        <sub>用真实调用检验核心链路</sub>
-      </td>
-      <td align="center" width="25%">
-        <strong>04 · 部署迭代</strong><br />
-        <sub>持续交付、备份与改进</sub>
-      </td>
-    </tr>
-  </table>
+  <p>
+    <kbd>01 发现问题</kbd> → <kbd>02 设计系统</kbd> → <kbd>03 构建验证</kbd> → <kbd>04 部署迭代</kbd><br /><br />
+    <sub>从真实需求出发，用真实调用验证核心链路，持续交付、备份与改进。</sub>
+  </p>
 </div>
 
 <div align="center">
