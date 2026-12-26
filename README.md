@@ -21,7 +21,7 @@
     <a href="https://github.com/StephenTang0736?tab=repositories">
       <img src="https://img.shields.io/github/stars/StephenTang0736?label=Stars&amp;style=flat-square&amp;logo=github&amp;color=00A88F" alt="GitHub stars" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=StephenTang0736&amp;label=Profile+views&amp;color=00A88F&amp;style=flat-square" alt="Profile views" />
+    <img src="https://hits.sh/github.com/StephenTang0736.svg?style=flat-square&amp;label=Profile%20views&amp;labelColor=081C24&amp;color=00A88F" alt="Profile views" />
   </p>
 </div>
 
