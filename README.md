@@ -15,12 +15,6 @@
   </p>
 
   <p>
-    <a href="https://github.com/StephenTang0736?tab=followers">
-      <img src="https://img.shields.io/github/followers/StephenTang0736?label=Followers&amp;style=flat-square&amp;logo=github&amp;color=00A88F" alt="GitHub followers" />
-    </a>
-    <a href="https://github.com/StephenTang0736?tab=repositories">
-      <img src="https://img.shields.io/github/stars/StephenTang0736?label=Stars&amp;style=flat-square&amp;logo=github&amp;color=00A88F" alt="GitHub stars" />
-    </a>
     <img src="https://hits.sh/github.com/StephenTang0736.svg?style=flat-square&amp;label=Profile%20views&amp;labelColor=081C24&amp;color=00A88F" alt="Profile views" />
   </p>
 </div>
@@ -96,13 +90,13 @@
 ## 开发进度
 
 <div align="center">
-  <sub>统计图由 GitHub 公开活动实时生成，随提交自动更新。</sub>
+  <sub>统计图由 GitHub 活动实时生成，随提交自动更新。</sub>
   <br /><br />
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-khaki-34.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=00C9A7&amp;text_color=C9D1D9&amp;icon_color=00C9A7&amp;rank_icon=github&amp;cache_seconds=21600" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-khaki-34.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github&amp;cache_seconds=21600" />
-    <img width="410" src="https://github-readme-stats-six-khaki-34.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github&amp;cache_seconds=21600" alt="GitHub development statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-khaki-34.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=00C9A7&amp;text_color=C9D1D9&amp;icon_color=00C9A7&amp;rank_icon=github&amp;hide=stars&amp;cache_seconds=21600" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-khaki-34.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github&amp;hide=stars&amp;cache_seconds=21600" />
+    <img width="410" src="https://github-readme-stats-six-khaki-34.vercel.app/api?username=StephenTang0736&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=008F76&amp;text_color=24292F&amp;icon_color=008F76&amp;rank_icon=github&amp;hide=stars&amp;cache_seconds=21600" alt="GitHub development statistics" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=00C9A7&amp;fire=FF6B35&amp;currStreakLabel=00C9A7&amp;sideLabels=00C9A7&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;dates=8B949E" />
