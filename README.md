@@ -109,6 +109,12 @@
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=008F76&amp;fire=FF6B35&amp;currStreakLabel=008F76&amp;sideLabels=008F76&amp;currStreakNum=24292F&amp;sideNums=24292F&amp;dates=57606A" />
     <img width="410" src="https://streak-stats.demolab.com?user=StephenTang0736&amp;theme=transparent&amp;hide_border=true&amp;ring=008F76&amp;fire=FF6B35&amp;currStreakLabel=008F76&amp;sideLabels=008F76&amp;currStreakNum=24292F&amp;sideNums=24292F&amp;dates=57606A" alt="GitHub contribution streak" />
   </picture>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://activity-graph-stephentang-h2lqxq2e0-wutang0736-7711.vercel.app/graph?username=StephenTang0736&amp;bg_color=00000000&amp;color=C9D1D9&amp;line=00C9A7&amp;point=FF6B35&amp;area=true&amp;area_color=00C9A7&amp;title_color=00C9A7&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://activity-graph-stephentang-h2lqxq2e0-wutang0736-7711.vercel.app/graph?username=StephenTang0736&amp;bg_color=00000000&amp;color=24292F&amp;line=008F76&amp;point=FF6B35&amp;area=true&amp;area_color=008F76&amp;title_color=008F76&amp;hide_border=true" />
+    <img width="100%" src="https://activity-graph-stephentang-h2lqxq2e0-wutang0736-7711.vercel.app/graph?username=StephenTang0736&amp;bg_color=00000000&amp;color=24292F&amp;line=008F76&amp;point=FF6B35&amp;area=true&amp;area_color=008F76&amp;title_color=008F76&amp;hide_border=true" alt="GitHub contribution activity graph" />
+  </picture>
 </div>
 
 ## 工作方式
